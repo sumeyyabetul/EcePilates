@@ -1,0 +1,18 @@
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editör
+.vscode/
+.idea/
+*.swp
+*~
+
+# Geçici dosyalar
+*.log
+*.tmp
+
+# Ortam değişkenleri (ileride backend eklenirse)
+.env
+.env.*

@@ -1,0 +1,248 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    line-height: 1.6;
+   
+  }
+
+  .header {
+    background: #143B40; /* Askeri yeşil rengi */
+    color: #fff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+  .navbar {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .nav-actions {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+  }
+
+  .nav-actions .cta-button {
+    text-decoration: none;
+    display: inline-block;
+  }
+
+  .cta-button--outline {
+    background: transparent;
+    border: 2px solid #ff9800;
+    color: #ff9800;
+  }
+
+  .cta-button--outline:hover {
+    background: #ff9800;
+    color: white;
+  }
+  
+  .nav-links {
+    list-style: none;
+    display: flex;
+  }
+  
+  .nav-links li {
+    margin: 0 1rem;
+  }
+  
+  .nav-links a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+  
+  .nav-links a:hover {
+    color: #ff9800;
+  }
+  
+  .cta-button {
+    background: #ff9800;
+    color: white;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .cta-button:hover {
+    background: #e67e22;
+  }
+  
+ 
+  .hero {
+    position: relative;
+    height: 100vh; /* Tam ekran yüksekliği */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #143B40; /* Metin için kontrast */
+    text-align: center;
+    overflow: hidden;
+  }
+  
+  .background-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Videoyu alanın tamamını kaplayacak şekilde ölçekler */
+    z-index: -1; /* Videoyu içeriklerin arkasına koyar */
+  }
+  
+  .hero-content {
+    position: relative;
+    z-index: 1; /* İçerik videonun üstünde görünür */
+  }
+  
+  
+  
+  .hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+  
+  .hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+  }
+  
+
+  .about {
+    padding: 3rem 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #143B40;
+    background-image: linear-gradient(rgba(20, 59, 64, 0.85), rgba(20, 59, 64, 0.85)), url("images/resim1.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #F5F5DC; /* Krem rengi */
+}
+    .about-content {
+    width: 50%;
+     padding: 2rem;
+}
+
+  
+  .about img {
+    max-width: 40%;
+    margin-top: 2rem;
+    border-radius: 10px;
+  }
+  .about h2 {
+    color: #F5F5DC;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.about p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.services {
+  padding: 3rem 1rem;
+  text-align: center;
+  background: #436E73; /* Yeni arka plan rengi */
+  color: black; /* Hizmetler yazısı için krem rengi */
+}
+.services h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+  .service-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+  
+  .card {
+    max-width: 300px;
+    padding: 1rem;
+    background: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    text-align: center;
+  }
+  
+  .card img {
+    width: 100%;
+    border-radius: 10px;
+  }
+  .card h3 {
+    margin: 1rem 0;
+    font-size: 1.5rem;
+  }
+  .card p {
+    font-size: 1rem;
+  }
+  
+ 
+  .contact {
+    padding: 3rem 1rem;
+    background: #3B5659;
+    text-align: center;
+    color : black;
+  }
+  .contact h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #143B40; /* Başlık rengi */
+}
+  .contact form {
+    max-width: 500px;
+    margin: 0 auto;
+  }
+  
+  .contact input, .contact textarea, .contact button {
+    width: 100%;
+    margin: 0.5rem 0;
+    padding: 0.7rem;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+  }
+  
+  .contact button {
+    background: #333;
+    color: white;
+    cursor: pointer;
+  }
+  
+  .footer {
+    background: #143B40;
+    color: #fff;
+     text-align: center;
+    padding: 1rem 0;
+  }
+  
+  .contact .phone {
+    font-size: 1.2rem;
+    margin-top: 1rem;
+    color: #333;
+  }
+ 
+  
